@@ -1,0 +1,17 @@
+{
+  "name": "nf3-sharp-libvips-repro",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Minimal repro: nf3 traceNodeModules drops @img/sharp-libvips-* (sharp's libvips dylib) because the package's exports map blocks ./package.json resolution",
+  "scripts": {
+    "repro": "node repro.mjs"
+  },
+  "dependencies": {
+    "sharp": "0.35.1"
+  },
+  "devDependencies": {
+    "exsolve": "1.0.8",
+    "nf3": "0.3.17"
+  }
+}
